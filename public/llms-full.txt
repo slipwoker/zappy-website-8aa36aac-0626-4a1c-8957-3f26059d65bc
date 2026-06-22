@@ -2,13 +2,13 @@
 
 An online store specializing in sports jerseys for football and basketball teams. The store caters to sports fans looking to purchase official or replica team shirts, combining passion for sports with e-commerce convenience.
 
-Source: https://jersey-the-world-8aa36aac.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הלבישו את התשוקה: חולצות קבוצות כדורגל לכל אוהד — Jersey the world
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app
+URL: https://example.com
 Description: חנות החולצות הרשמית שמביאה את האצטדיון עד אליכם. גלו מבחר ענק של חולצות כדורגל מקוריות וחולצות NBA מקוריות ישראל במשלוח מהיר. הצטרפו למועדון האוהדים עכשיו!
 
 הלבישו את התשוקה: חולצות קבוצות כדורגל לכל אוהד — Jersey the world
@@ -478,7 +478,7 @@ Description: חנות החולצות הרשמית שמביאה את האצטדי
 
 ## מהפרמייר ליג ועד ה-NBA: תרבות הלבוש שמנצחת — Jersey the world
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/leagues-culture
+URL: https://example.com/leagues-culture
 Description: צללו לעולם שבו ליגות הכדורגל והכדורסל פוגשות סטייל מנצח. איך חולצות קבוצות כדורגל מעצבות תרבות אוהדים? היכנסו למדריך השלם ותתחילו לחיות את המשחק.
 
 מהפרמייר ליג ועד ה-NBA: תרבות הלבוש שמנצחת — Jersey the world
@@ -967,7 +967,7 @@ Description: צללו לעולם שבו ליגות הכדורגל והכדורס
 
 ## מאהבת המשחק לחולצה שאתם לובשים: הסיפור — Jersey the world
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/story
+URL: https://example.com/story
 Description: מאחורי כל חולצת כדורגל מקורית מסתתר סיפור של תשוקה. הכירו את המסע שלנו מחזון להלבשת אלפי אוהדים, ולמה אנחנו הרבה יותר מעוד חנות. בואו להיות חלק מהאגדה.
 
 מאהבת המשחק לחולצה שאתם לובשים: הסיפור — Jersey the world
@@ -1408,7 +1408,7 @@ Jersey the world נולד מתוך אהבה עמוקה לכדורגל וכדור
 
 ## רוצים את החולצה הנכונה? דברו איתנו עכשיו — Jersey the world
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/contact
+URL: https://example.com/contact
 Description: צריכים עזרה במציאת חולצות קבוצות כדורגל המושלמות? צוות האוהדים שלנו כאן בשבילכם. מלאו את הפרטים עוד היום ונחזור אליכם עם כל התשובות, בזמן שאתם חולמים על שער הניצחון.
 
 רוצים את החולצה הנכונה? דברו איתנו עכשיו — Jersey the world
@@ -1742,7 +1742,7 @@ Description: צריכים עזרה במציאת חולצות קבוצות כדו
 
 ## מוצרים
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - Jersey the world
 
 מוצרים - Jersey the world
@@ -2000,7 +2000,7 @@ Description: המוצרים שלנו - Jersey the world
 
 ## עגלת קניות
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - Jersey the world
@@ -2234,7 +2234,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - Jersey the world
@@ -2654,7 +2654,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - Jersey the world
@@ -2895,7 +2895,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - Jersey the world
@@ -3291,7 +3291,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - Jersey the world
@@ -3549,7 +3549,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - Jersey the world
@@ -3836,7 +3836,7 @@ Jersey the world מחויבת לשביעות רצון לקוחותיה. מדינ
 
 ## פרטי המוצר
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - Jersey the world
 
 פרטי המוצר - Jersey the world
@@ -4072,7 +4072,7 @@ Description: פרטי המוצר - Jersey the world
 
 ## מוצרים
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - Jersey the world
 
 מוצרים - Jersey the world
@@ -4332,7 +4332,7 @@ Description: מוצרים - Jersey the world
 
 ## מדיניות פרטיות
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4610,7 +4610,7 @@ Jersey the world ("החברה", "אנו", "שלנו") מחויבת להגן על
 
 ## הצהרת נגישות
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4897,7 +4897,7 @@ Jersey the world מחויבת להנגיש את השירותים לכלל הצי
 
 ## תנאי שימוש
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5203,7 +5203,7 @@ Jersey the world מספקת E-commerce / Sports Apparel דרך האתר. השי�
 
 ## תודה רבה - פנייתך התקבלה | Jersey the world
 
-URL: https://jersey-the-world-8aa36aac.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה שפנית אלינו. פנייתך התקבלה ותטופל בהקדם. חזרו לדף הבית לצפייה בקולקציית חולצות קבוצות כדורגל.
 
 תודה רבה - פנייתך התקבלה | Jersey the world

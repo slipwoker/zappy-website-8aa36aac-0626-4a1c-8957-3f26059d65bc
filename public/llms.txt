@@ -7,69 +7,69 @@
 ## Pages
 
 ### בית
-https://jersey-the-world-8aa36aac.zappy5.app
+https://example.com
 חנות החולצות הרשמית שמביאה את האצטדיון עד אליכם. גלו מבחר ענק של חולצות כדורגל מקוריות וחולצות NBA מקוריות ישראל במשלוח מהיר. הצטרפו למועדון האוהדים עכשיו!
 
 ### ליגות ותרבות
-https://jersey-the-world-8aa36aac.zappy5.app/leagues-culture
+https://example.com/leagues-culture
 צללו לעולם שבו ליגות הכדורגל והכדורסל פוגשות סטייל מנצח. איך חולצות קבוצות כדורגל מעצבות תרבות אוהדים? היכנסו למדריך השלם ותתחילו לחיות את המשחק.
 
 ### הסיפור
-https://jersey-the-world-8aa36aac.zappy5.app/story
+https://example.com/story
 מאחורי כל חולצת כדורגל מקורית מסתתר סיפור של תשוקה. הכירו את המסע שלנו מחזון להלבשת אלפי אוהדים, ולמה אנחנו הרבה יותר מעוד חנות. בואו להיות חלק מהאגדה.
 
 ### צור קשר
-https://jersey-the-world-8aa36aac.zappy5.app/contact
+https://example.com/contact
 צריכים עזרה במציאת חולצות קבוצות כדורגל המושלמות? צוות האוהדים שלנו כאן בשבילכם. מלאו את הפרטים עוד היום ונחזור אליכם עם כל התשובות, בזמן שאתם חולמים על שער הניצחון.
 
 ### Products
-https://jersey-the-world-8aa36aac.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - Jersey the world
 
 ### Cart
-https://jersey-the-world-8aa36aac.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://jersey-the-world-8aa36aac.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://jersey-the-world-8aa36aac.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://jersey-the-world-8aa36aac.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://jersey-the-world-8aa36aac.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://jersey-the-world-8aa36aac.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - Jersey the world
 
 ### Category
-https://jersey-the-world-8aa36aac.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - Jersey the world
 
 ### תודה רבה - פנייתך התקבלה | Jersey the world
-https://jersey-the-world-8aa36aac.zappy5.app/thank-you
+https://example.com/thank-you
 תודה שפנית אלינו. פנייתך התקבלה ותטופל בהקדם. חזרו לדף הבית לצפייה בקולקציית חולצות קבוצות כדורגל.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://jersey-the-world-8aa36aac.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://jersey-the-world-8aa36aac.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://jersey-the-world-8aa36aac.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -97,8 +97,8 @@ E-commerce / Sports Apparel
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://jersey-the-world-8aa36aac.zappy5.app/sitemap.xml
-- Robots: https://jersey-the-world-8aa36aac.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://jersey-the-world-8aa36aac.zappy5.app/llms-full.txt
-- Products (JSON): https://jersey-the-world-8aa36aac.zappy5.app/products.json
-- Products (Google Merchant RSS): https://jersey-the-world-8aa36aac.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
